@@ -1,13 +1,17 @@
-# Descoberta de Dados - Supermercado no Chile
+# Credit Score - Naive Bayes
 
-Este projeto explora um conjunto de dados de um **supermercado no Chile**, utilizando ferramentas de análise e visualização de dados em Python.  
-A ideia principal é aplicar conceitos estatísticos básicos e criar **gráficos interativos e visuais** para entender melhor os preços e promoções dos produtos.
+Este projeto aplica o algoritmo **Naive Bayes (GaussianNB)** para classificar o **score de crédito** a partir de uma base previamente preparada.  
+A ideia principal é treinar o modelo, gerar previsões e avaliar o desempenho com métricas de classificação e **matriz de confusão** (incluindo visualizações).
 
 ---
 
 ## Estrutura do Projeto
-- `PROJETO_01.ipynb` → Notebook principal com todo o fluxo de análise.
-- `SUPERMERCADO_CHILE.csv` → Base de dados usada no projeto.
+- `Project - Naive Bayes.ipynb` → Notebook principal com todo o fluxo de modelagem e avaliação.
+- `DATA/` → Pasta com os arquivos `.csv` usados no projeto:
+  - `X_train_balanced.csv`
+  - `X_test.csv`
+  - `y_train_balanced.csv`
+  - `y_test.csv`
 - `requirements.txt` → Lista de dependências para rodar o projeto.
 
 ---
@@ -16,6 +20,21 @@ A ideia principal é aplicar conceitos estatísticos básicos e criar **gráfico
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/pencz-ae/project-statistics_and_data_viz
-   cd project-statistics_and_data_viz
-2. Execute o projeto.
+   git clone https://github.com/SEU_USUARIO/projeto_credit_score-naive_bayes.git
+   cd projeto_credit_score-naive_bayes
+   ```
+
+2. Crie e ative um ambiente virtual:
+   ```python -m venv .venv
+   source .venv/bin/activate
+   ```
+3. Instale as dependências:
+   ```pip install -r requirements.txt
+   ```
+
+## Observações
+
+Este notebook parte do pressuposto de que os dados já passaram por etapas anteriores como:
+tratamento, balanceamento de classes, conversão de variáveis categóricas e separação em treino/teste.
+
+Garanta que os arquivos estejam presentes na pasta DATA/ com os mesmos nomes esperados no notebook.

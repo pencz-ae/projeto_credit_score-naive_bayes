@@ -26,7 +26,6 @@ Thumbs.db
 # Data / outputs (ajuste conforme seu projeto)
 *.pkl
 *.joblib
-*.csv
 *.parquet
 *.xlsx
 *.db
