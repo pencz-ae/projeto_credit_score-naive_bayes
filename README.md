@@ -19,17 +19,19 @@ A ideia principal é treinar o modelo, gerar previsões e avaliar o desempenho c
 ## Instalação e Setup
 
 1. Clone este repositório:
-   ```bash
+   ```
    git clone https://github.com/SEU_USUARIO/projeto_credit_score-naive_bayes.git
    cd projeto_credit_score-naive_bayes
    ```
 
 2. Crie e ative um ambiente virtual:
-   ```python -m venv .venv
+   ```
+   python -m venv .venv
    source .venv/bin/activate
    ```
 3. Instale as dependências:
-   ```pip install -r requirements.txt
+   ```
+   pip install -r requirements.txt
    ```
 
 ## Observações
